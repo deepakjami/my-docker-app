@@ -1,0 +1,24 @@
+# Extract the zip file to a folder
+
+# Navigate to the extracted folder
+cd path\to\devops-external
+
+# Initialize git
+git init
+
+# Add all files
+git add .
+
+# Commit
+git commit -m "Add Flask app with Docker build workflow"
+
+# Create a new repository on GitHub (do this manually on github.com)
+# Then add remote (replace YOUR_USERNAME with your GitHub username)
+git remote add origin https://github.com/YOUR_USERNAME/devops-external.git
+
+# Push to GitHub
+git branch -M main
+git push -u origin main
+
+# Go to GitHub Actions tab to see the workflow running
+# https://github.com/YOUR_USERNAME/devops-external/actions
